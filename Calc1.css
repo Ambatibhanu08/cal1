@@ -1,0 +1,55 @@
+.section{
+    padding: 50px 40px;
+    align-content: center;
+    justify-content: center;
+    padding-left: 690px;
+    padding-top: 220px;
+}
+.box{
+    background: rgb(107, 146, 152);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 300px;
+    text-align: center;
+    display: grid;
+    grid-auto-flow: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border-radius: 20px;
+}
+.header{
+    text-align: center;
+    padding: 10px 20px;
+}
+html{
+    background: url(https://i.pinimg.com/736x/85/27/80/852780fa37ed3f8a8948cf8058082266.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box input,section{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    font-size: 14px;
+}
+.box button{
+    margin-top: 10px;
+    padding: 10px;
+    background-color: antiquewhite;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover{
+    background-color: bisque;
+}
